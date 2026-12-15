@@ -59,7 +59,7 @@ a { color: var(--blue); }
 .hero {
   background: var(--blue);
   color: #fff;
-  padding: 40px 0 72px;
+  padding: 40px 0 150px;
   overflow: hidden;
   position: relative;
 }
