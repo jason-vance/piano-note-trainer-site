@@ -1,0 +1,3 @@
+# Piano Note Trainer teacher access codes, as SHA-256 hashes (one per line).
+# Made with tools/teacher_codes.py. Lines starting with # are ignored.
+416f2ef31aaea83786daa8a3d779be209d2d3b52978d68dacf5f6d51af0455e8
